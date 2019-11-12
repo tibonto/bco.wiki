@@ -1,0 +1,1 @@
+A network of core vocabularies for manufacturing and Industry 4.0
